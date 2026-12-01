@@ -1,6 +1,6 @@
-import { ShieldCheck } from 'lucide-react'
-import { reviewing } from '../data/content'
-import Reveal from './Reveal'
+import { ShieldCheck } from "lucide-react";
+import { reviewing } from "../data/content";
+import Reveal from "./Reveal";
 
 export default function Reviewer() {
   return (
@@ -8,7 +8,7 @@ export default function Reviewer() {
       <div className="container">
         <Reveal className="section-head">
           <p className="tag">05a · Service</p>
-          <h2>Reviewer for international journals</h2>
+          <h2>Reviewer for international publications</h2>
         </Reveal>
 
         <Reveal delay={80} className="reviewer-list">
@@ -22,6 +22,8 @@ export default function Reviewer() {
             </div>
           ))}
         </Reveal>
+
+        
       </div>
 
       <style>{`
@@ -65,5 +67,5 @@ export default function Reviewer() {
         }
       `}</style>
     </section>
-  )
+  );
 }
